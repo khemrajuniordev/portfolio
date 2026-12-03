@@ -9,10 +9,12 @@ import {
   SiVite,
   SiWordpress,
   SiSupabase,
+  SiSqlite,
 } from "react-icons/si";
 import crmOperadoraSaude from "@/assets/crm-operadora-saude.png";
 import innovaSaude from "@/assets/innova-saude.png";
 import nativaFacil from "@/assets/nativa-facil.jpg";
+import liveSchemaStudio from "@/assets/liveschema-studio.png";
 
 // Map technology names to their icons and colors
 const techIcons: Record<string, { icon: React.ElementType; color: string }> = {
@@ -22,6 +24,7 @@ const techIcons: Record<string, { icon: React.ElementType; color: string }> = {
   Supabase: { icon: SiSupabase, color: "#3ECF8E" },
   Vite: { icon: SiVite, color: "#646CFF" },
   WordPress: { icon: SiWordpress, color: "#21759B" },
+  SQLite: { icon: SiSqlite, color: "#003B57" },
 };
 
 const projects = [
@@ -61,6 +64,25 @@ const projects = [
       "Interface moderna com tema escuro (Dark Mode) de alta performance",
     ],
     type: "Emprego",
+    year: "2026",
+  },
+  {
+    title: "LiveSchema Studio",
+    subtitle: "Visualizador Reativo de Banco de Dados",
+    description:
+      "Ferramenta onde o SQL vira diagrama entidade-relacionamento em tempo real, a cada tecla. Criada para quem está aprendendo SQL entender na prática tabelas, chaves primárias e estrangeiras e inserção de dados. Roda inteira no navegador, sem login e sem servidor.",
+    image: liveSchemaStudio,
+    liveUrl: "https://liveschemastudio.vercel.app/",
+    technologies: ["React", "TypeScript", "Tailwind CSS", "Vite", "SQLite"],
+    features: [
+      "Diagrama ER montado ao vivo a partir do CREATE TABLE",
+      "Editor SQL com abas, realce e autocomplete (Monaco)",
+      "Relacionamentos, PK, FK e triggers detectados automaticamente",
+      "Execução das consultas em SQLite no navegador (WebAssembly)",
+      "Canvas com zoom, arrastar e auto-layout sem sobreposição",
+      "Exportar .sql, imprimir em PDF e link compartilhável",
+    ],
+    type: "Pessoal",
     year: "2026",
   },
   {
@@ -123,7 +145,7 @@ const Projects = () => {
               animate={inView ? { y: 0, opacity: 1 } : {}}
               transition={{ delay: 0.4 }}
             >
-              Projetos desenvolvidos profissionalmente em empresas e como freelancer
+              Projetos desenvolvidos em empresas, como freelancer e por conta própria
             </motion.p>
           </div>
 
