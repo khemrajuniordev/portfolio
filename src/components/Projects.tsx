@@ -10,11 +10,18 @@ import {
   SiWordpress,
   SiSupabase,
   SiSqlite,
+  SiReactrouter,
+  SiNodedotjs,
+  SiExpress,
+  SiPostgresql,
+  SiHtml5,
 } from "react-icons/si";
 import crmOperadoraSaude from "@/assets/crm-operadora-saude.png";
 import innovaSaude from "@/assets/innova-saude.png";
 import nativaFacil from "@/assets/nativa-facil.jpg";
 import liveSchemaStudio from "@/assets/liveschema-studio.png";
+import gestaoTi from "@/assets/gestao-ti.png";
+import mediRoom from "@/assets/mediroom.png";
 
 // Map technology names to their icons and colors
 const techIcons: Record<string, { icon: React.ElementType; color: string }> = {
@@ -25,9 +32,27 @@ const techIcons: Record<string, { icon: React.ElementType; color: string }> = {
   Vite: { icon: SiVite, color: "#646CFF" },
   WordPress: { icon: SiWordpress, color: "#21759B" },
   SQLite: { icon: SiSqlite, color: "#003B57" },
+  "React Router": { icon: SiReactrouter, color: "#CA4245" },
+  "Node.js": { icon: SiNodedotjs, color: "#339933" },
+  Express: { icon: SiExpress, color: "#FFFFFF" },
+  PostgreSQL: { icon: SiPostgresql, color: "#4169E1" },
+  "HTML/CSS": { icon: SiHtml5, color: "#E34F26" },
 };
 
-const projects = [
+type Project = {
+  title: string;
+  subtitle: string;
+  description: string;
+  image: string;
+  liveUrl: string;
+  technologies: string[];
+  features: string[];
+  type: string;
+  year: string;
+  demoAccess?: { email: string; senha: string };
+};
+
+const projects: Project[] = [
   {
     title: "Innova Plano de Saúde",
     subtitle: "Migração WordPress para React & Rede de Atendimento",
@@ -84,6 +109,45 @@ const projects = [
     ],
     type: "Pessoal",
     year: "2026",
+  },
+  {
+    title: "Gestão de TI",
+    subtitle: "Help Desk com SLA, Inventário e Licenças",
+    description:
+      "Sistema de chamados internos de TI: abertura com anexos, fila com SLA por prioridade, atendimento com histórico, inventário de equipamentos, licenças e cofre de senhas. A versão em produção roda com Supabase; o link abre a demonstração, com dados fictícios no próprio navegador.",
+    image: gestaoTi,
+    liveUrl: "https://gestaoti-raj.vercel.app/",
+    technologies: ["React", "TypeScript", "Vite", "React Router", "Supabase"],
+    features: [
+      "SLA automático por prioridade, de 4h a 3 dias, com alertas de vencimento",
+      "Fila com triagem, responsável, notas internas e histórico de cada mudança",
+      "Descrição do chamado organizada por IA, com revisão de quem abriu",
+      "Painel de gestão com SLA, satisfação, custos de licenças e renovações",
+      "Inventário de equipamentos, licenças e cofre de senhas com auditoria",
+      "Quatro papéis: solicitante, técnico, gestão e administrador",
+    ],
+    type: "Pessoal",
+    year: "2026",
+  },
+  {
+    title: "MediRoom",
+    subtitle: "Rastreabilidade de Salas e Equipamentos Hospitalares",
+    description:
+      "Controle de empréstimo de equipamentos médicos críticos e de salas cirúrgicas: check-out exige responsável e procedimento, e o recurso fica bloqueado até o check-in. Projeto em equipe do bootcamp 1000devs Fullstack, em que atuei como Scrum Master/PMO e no frontend.",
+    image: mediRoom,
+    liveUrl: "https://mediroom-two.vercel.app/",
+    technologies: ["TypeScript", "Node.js", "Express", "PostgreSQL", "HTML/CSS"],
+    features: [
+      "Check-out e check-in com bloqueio contra retiradas simultâneas",
+      "Transação com SELECT ... FOR UPDATE e índice único de reserva ativa",
+      "Histórico de movimentações com responsável, procedimento e datas",
+      "Login com hash scrypt e sessão por token, com perfis TI, enfermagem e médico",
+      "Cadastro de salas e equipamentos com patrimônio único",
+      "API REST em Express na Vercel e PostgreSQL no Supabase",
+    ],
+    type: "Acadêmico",
+    year: "2026",
+    demoAccess: { email: "ti@mediroom.com", senha: "ti123456" },
   },
   {
     title: "CRM Operadora de Saúde",
@@ -258,6 +322,27 @@ const Projects = () => {
                       ))}
                     </div>
                   </div>
+
+                  {/* Demo access */}
+                  {project.demoAccess && (
+                    <div className="mb-4 rounded-lg border border-primary/20 bg-primary/5 p-3">
+                      <h4 className="text-xs font-semibold text-secondary mb-1.5">
+                        Acesso de demonstração
+                      </h4>
+                      <p className="text-[11px] text-muted-foreground">
+                        E-mail:{" "}
+                        <span className="font-mono text-foreground">
+                          {project.demoAccess.email}
+                        </span>
+                      </p>
+                      <p className="text-[11px] text-muted-foreground">
+                        Senha:{" "}
+                        <span className="font-mono text-foreground">
+                          {project.demoAccess.senha}
+                        </span>
+                      </p>
+                    </div>
+                  )}
 
                   {/* Actions */}
                   <div className="flex gap-3 mt-auto pt-2">
