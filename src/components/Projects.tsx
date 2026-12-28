@@ -147,7 +147,7 @@ const projects: Project[] = [
     ],
     type: "Acadêmico",
     year: "2026",
-    demoAccess: { email: "ti@mediroom.com", senha: "ti123456" },
+    demoAccess: { email: "ti@mediroom.com", senha: "12345678" },
   },
   {
     title: "CRM Operadora de Saúde",
