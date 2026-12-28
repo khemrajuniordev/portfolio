@@ -54,7 +54,7 @@ const Footer = () => {
               );
             })}
             <motion.a
-              href="https://drive.google.com/file/d/1nIAQoCUliJ_iD7DhUuMb57jqK_3y4vv7/view?usp=sharing"
+              href="https://drive.google.com/file/d/1uPaJDcEjVXnvN1RKcyb6_uWD9MPlgYuW/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 bg-primary/10 border border-primary/30 rounded-full hover:bg-primary/20 transition-all"
