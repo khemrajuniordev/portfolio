@@ -155,7 +155,7 @@ const projects: Project[] = [
     description:
       "Plataforma completa de CRM para operadoras de saúde centralizando atendimento médico, triagem de enfermagem integrada, controle financeiro, gestão de solicitações e alertas de consultas.",
     image: crmOperadoraSaude,
-    liveUrl: "https://crmoperadorasaude.vercel.app/",
+    liveUrl: "https://controle-crm-operadora-saude.vercel.app/",
     technologies: ["React", "TypeScript", "Tailwind CSS", "Vite"],
     features: [
       "Centralização de solicitações e pagamentos",
