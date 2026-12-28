@@ -174,7 +174,7 @@ const Hero = () => {
               <Tooltip>
                 <TooltipTrigger asChild>
                   <a
-                    href="https://www.linkedin.com/in/khemrajuniordev"
+                    href="https://www.linkedin.com/in/khemrajunior"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
