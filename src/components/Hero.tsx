@@ -199,7 +199,7 @@ const Hero = () => {
 
               {/* Download CV Button */}
               <a
-                href="https://drive.google.com/file/d/1jTedfV-o8rX_D9rH1aBQ0o_OQBgzK4uD/view?usp=sharing"
+                href="https://drive.google.com/file/d/1nIAQoCUliJ_iD7DhUuMb57jqK_3y4vv7/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -375,7 +375,7 @@ const Hero = () => {
 
                 {/* Download CV Button */}
                 <a
-                  href="https://drive.google.com/file/d/1jTedfV-o8rX_D9rH1aBQ0o_OQBgzK4uD/view?usp=sharing"
+                  href="https://drive.google.com/file/d/1nIAQoCUliJ_iD7DhUuMb57jqK_3y4vv7/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
